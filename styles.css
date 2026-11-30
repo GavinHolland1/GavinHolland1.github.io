@@ -1411,3 +1411,360 @@ textarea {
     justify-content: flex-start;
   }
 }
+
+/* ========================================
+   WINTER SECTION, SPRING BAND, HERO PROMO (added 11/2026)
+======================================== */
+.hero-promo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 26px;
+  padding: 10px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.hero-promo:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.snow-ico {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.winter {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(61, 92, 53, 0.07) 0 3px, transparent 4px),
+    radial-gradient(circle at 83% 12%, rgba(61, 92, 53, 0.06) 0 2px, transparent 3px),
+    radial-gradient(circle at 70% 78%, rgba(61, 92, 53, 0.06) 0 3px, transparent 4px),
+    radial-gradient(circle at 28% 86%, rgba(61, 92, 53, 0.05) 0 2px, transparent 3px),
+    linear-gradient(180deg, #EEF3F1 0%, #FFFFFF 100%);
+}
+
+.winter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.winter-card {
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 40px 34px;
+  text-align: center;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.winter-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--accent);
+}
+
+.winter-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.winter-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.winter-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.winter-card p {
+  color: var(--text-light);
+  font-size: 0.97rem;
+}
+
+.winter-promo {
+  margin-top: 44px;
+  background: var(--primary);
+  color: var(--white);
+  border-radius: 8px;
+  padding: 36px 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.promo-tag {
+  display: inline-block;
+  background: #c98a2b;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.winter-promo h3 {
+  color: var(--white);
+  font-size: 1.5rem;
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+
+.winter-promo p {
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 8px;
+}
+
+.winter-promo small {
+  display: block;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 0.74rem;
+  line-height: 1.5;
+}
+
+.btn-promo {
+  flex-shrink: 0;
+  background: var(--white);
+  color: var(--primary);
+  border-color: var(--white);
+  padding: 18px 34px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.btn-promo:hover {
+  background: transparent;
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.spring {
+  padding: 64px 0;
+  border-top: 1px solid var(--border);
+}
+
+.spring-inner {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.spring-text h2 {
+  margin-bottom: 14px;
+}
+
+.spring-text > p {
+  color: var(--text-light);
+  margin-bottom: 16px;
+  max-width: 560px;
+}
+
+.spring-points {
+  list-style: none;
+}
+
+.spring-points li {
+  position: relative;
+  padding-left: 26px;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.spring-points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.spring-cta {
+  text-align: center;
+}
+
+.btn-large {
+  padding: 20px 36px;
+  font-size: 1rem;
+}
+
+.spring-note {
+  margin-top: 12px;
+  font-size: 0.82rem;
+  color: var(--text-light);
+}
+
+/* 7th review sits centered in its row */
+@media (min-width: 901px) {
+  .reviews-grid .review-card:last-child:nth-child(3n + 1) {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 900px) {
+  .winter-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .winter-promo {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px 28px;
+  }
+  .btn-promo {
+    width: 100%;
+    text-align: center;
+  }
+  .spring-inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .spring-cta {
+    text-align: left;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-promo {
+    font-size: 0.8rem;
+    padding: 9px 16px;
+    border-radius: 18px;
+    line-height: 1.4;
+  }
+}
+
+/* contact form extras */
+.field-hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.78rem;
+  color: var(--text-light);
+}
+
+.form-note-alert {
+  color: var(--primary-dark);
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.form-success {
+  max-width: 780px;
+  margin: 0 auto;
+  background: var(--bg-alt);
+  border: 1.5px solid var(--accent);
+  border-radius: 8px;
+  padding: 52px 40px;
+  text-align: center;
+}
+
+.form-success h2 {
+  margin-bottom: 14px;
+}
+
+.form-success p {
+  color: var(--text-light);
+  margin-bottom: 14px;
+}
+
+.form-success a:not(.btn) {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.form-success .btn {
+  margin-top: 12px;
+}
+
+/* hero readability: lighter small text over the photo (added 11/2026) */
+.hero-eyebrow {
+  color: #e6f1e2;
+  border-color: rgba(255, 255, 255, 0.35);
+  font-size: 0.7rem;
+}
+
+.hero-price {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 640px) {
+  .hero-eyebrow {
+    letter-spacing: 0.14em;
+    padding: 7px 14px;
+    line-height: 1.5;
+  }
+}
+
+.field-hint[hidden] {
+  display: none;
+}
+
+/* ========================================
+   ABOUT — OWNER PHOTO (added 11/2026)
+======================================== */
+.about-grid {
+  max-width: 1040px;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.about-photo {
+  margin: 0;
+}
+
+.about-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.about-photo figcaption {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-light);
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    max-width: 780px;
+  }
+  .about-photo {
+    max-width: 440px;
+    margin: 0 auto;
+  }
+}
